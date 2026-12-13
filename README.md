@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Hey! I'm Ridhim, or RedstoneGuy. I'm a 10th grade student from India with a passion for technology and software development. My current skillset includes front-end JavaScript, Node.js, Express.js, and MariaDB. I''m currently continuing to grow my skills in Back-End Web Development while building projects!
+Hey! I'm Ridhim, or RedstoneGuy. I'm an 11th grade student from India with a passion for technology and software development. My current skillset includes front-end JavaScript, Node.js, Express.js, and MariaDB. I''m currently continuing to grow my skills in Competitive Coding and Back-End Web Development while building projects!
 
 [![My Skills](https://skillicons.dev/icons?i=js,html,nodejs,express,mysql,docker,)](https://skillicons.dev)
 
